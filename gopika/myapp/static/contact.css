@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('backgrond.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+nav {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: aliceblue;
+    padding: 15px;
+    width: 38%;
+    margin-left: auto;
+    margin-right: 20px;
+    margin-top: 20px;
+}
+
+nav a {
+    color: #54335c;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+h1 {
+    color: paleturquoise;
+    font-size: 90px;
+    margin: 20px;
+}
+
+.contact-details {
+    color: white;
+    margin: 50px 80px;
+}
+
+.contact-details h2 {
+    font-size: 28px;
+    margin-top: 45px;
+    margin-bottom: 20px;
+}
+
+.contact-details p {
+    font-size: 16px;
+    line-height: 22px;
+}
+
+footer {
+    background-color: gray;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
+a{
+    text-decoration: none;
+}
